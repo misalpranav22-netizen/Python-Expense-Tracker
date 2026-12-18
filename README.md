@@ -65,4 +65,3 @@ python expense_tracker.py
 **Pranav Misal**
 
 B.E. Artificial Intelligence & Machine Learning
-
